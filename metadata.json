@@ -1,0 +1,6 @@
+{
+  "name": "Thomas Creative Studio",
+  "description": "Premium creative design services, digital products, and business websites for modern creators, businesses, and individuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
